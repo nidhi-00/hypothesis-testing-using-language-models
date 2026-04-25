@@ -1,0 +1,2 @@
+Pearson r between word length and frequency = -0.05835935633249836
+p-value = 2.541522386792043e-34
